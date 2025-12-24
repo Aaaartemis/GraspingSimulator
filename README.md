@@ -18,7 +18,7 @@ The pipeline is:
    held-out test set.
 
 All entry points are in `main.py`, which is controlled from the command line
-using `argparse` flags.
+using `argparse` flags. 
 
 
 ## Project Structure
