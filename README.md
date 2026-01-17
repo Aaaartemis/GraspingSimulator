@@ -47,11 +47,9 @@ Main file structure:
 
 ## Installation
 
-Clone the repo and install dependencies:
+Install dependencies:
 
 ```bash
-git clone https://github.com/yourusername/project-name.git
-cd project-name
 pip install -r requirements.txt
 ```
 
